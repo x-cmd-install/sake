@@ -14,12 +14,12 @@ x install sake
 
 ## Code insight
 
-Total: **15,737** lines of code across **102** files in the top 5 languages.
+Total: **16,450** lines of code across **108** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,381 | 759 | 2,086 | 66 |
-| Yaml | 2,668 | 71 | 411 | 19 |
+| Go | 12,021 | 862 | 2,186 | 71 |
+| Yaml | 2,741 | 76 | 424 | 20 |
 | Svg | 1,374 | 139 | 3 | 9 |
 | Sh | 172 | 11 | 34 | 7 |
 | Json | 73 | 0 | 0 | 1 |
@@ -33,7 +33,7 @@ Total: **15,737** lines of code across **102** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.1` (2023-09-25)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 16
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **15,737** lines of code across **102** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 26 · **Open PRs**: 4 · **Closed issues**: 24 · **Open issues**: 12 · **Commits**: 81
+- **Releases**: 14 · **Merged PRs**: 27 · **Open PRs**: 1 · **Closed issues**: 24 · **Open issues**: 12 · **Commits**: 82
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 360d | 2025-12-05 | 0 | 1 | 1 | 0 | 0 | 2 |
-| last720d | 2024-12-10 | 0 | 1 | 2 | 1 | 2 | 7 |
+| 30d | 2026-11-01 | 0 | 1 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-02 | 0 | 1 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-02 | 0 | 1 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-04 | 0 | 1 | 0 | 0 | 0 | 2 |
+| 360d | 2025-12-06 | 0 | 2 | 1 | 0 | 0 | 3 |
+| last720d | 2024-12-11 | 0 | 2 | 1 | 1 | 2 | 8 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for sake lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:58:58Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:06:06Z._
