@@ -14,11 +14,11 @@ x install sake
 
 ## Code insight
 
-Total: **25,901** lines of code across **167** files in the top 5 languages.
+Total: **29,173** lines of code across **178** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 21,471 | 1,974 | 3,593 | 130 |
+| Go | 24,748 | 2,470 | 3,919 | 141 |
 | Yaml | 2,742 | 78 | 424 | 20 |
 | Svg | 1,374 | 139 | 3 | 9 |
 | Sh | 172 | 12 | 34 | 7 |
@@ -32,8 +32,8 @@ Total: **25,901** lines of code across **167** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.16.0` (2026-12-05)
-- **Last commit**: 2026-12-05
+- **Latest**: `v0.18.0` (2026-12-06)
+- **Last commit**: 2026-12-06
 - **Assets in release**: 17
 
 ## Popularity
@@ -42,40 +42,40 @@ Total: **25,901** lines of code across **167** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 30 · **Open PRs**: 1 · **Closed issues**: 31 · **Open issues**: 5 · **Commits**: 85
+- **Releases**: 17 · **Merged PRs**: 37 · **Open PRs**: 1 · **Closed issues**: 35 · **Open issues**: 1 · **Commits**: 93
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 3 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 1 | 3 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 1 | 3 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 1 | 3 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 1 | 5 | 1 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 1 | 5 | 1 | 1 | 2 | 10 |
+| 30d | 2026-11-08 | 3 | 10 | 1 | 0 | 0 | 13 |
+| last60d | 2026-10-09 | 3 | 10 | 1 | 0 | 0 | 13 |
+| 90d | 2026-09-09 | 3 | 10 | 1 | 0 | 0 | 13 |
+| last180d | 2026-06-11 | 3 | 10 | 1 | 0 | 0 | 13 |
+| 360d | 2025-12-13 | 3 | 12 | 1 | 0 | 0 | 14 |
+| last720d | 2024-12-18 | 3 | 12 | 1 | 3 | 0 | 18 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/alajmo/sake/releases/download/v0.16.0/checksums.txt) | 1.5 KiB | `other` |
-| [sake_0.16.0_darwin_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_darwin_amd64.tar.gz) | 4.1 MiB | `native/darwin/x64` |
-| [sake_0.16.0_darwin_arm64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_darwin_arm64.tar.gz) | 3.8 MiB | `native/darwin/arm64` |
-| [sake_0.16.0_freebsd_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_freebsd_386.tar.gz) | 3.8 MiB | `native/unknown` |
-| [sake_0.16.0_freebsd_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_freebsd_amd64.tar.gz) | 4.0 MiB | `native/linux/x64` |
-| [sake_0.16.0_linux_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_linux_386.tar.gz) | 3.9 MiB | `native/unknown` |
-| [sake_0.16.0_linux_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_linux_amd64.tar.gz) | 4.0 MiB | `native/linux/x64` |
-| [sake_0.16.0_linux_arm.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_linux_arm.tar.gz) | 3.8 MiB | `native/linux/arm` |
-| [sake_0.16.0_linux_arm64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_linux_arm64.tar.gz) | 3.6 MiB | `native/linux/arm64` |
-| [sake_0.16.0_netbsd_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_netbsd_386.tar.gz) | 3.8 MiB | `native/unknown` |
-| [sake_0.16.0_netbsd_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_netbsd_amd64.tar.gz) | 4.0 MiB | `native/linux/x64` |
-| [sake_0.16.0_netbsd_arm.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_netbsd_arm.tar.gz) | 3.8 MiB | `native/linux/arm` |
-| [sake_0.16.0_netbsd_arm64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_netbsd_arm64.tar.gz) | 3.6 MiB | `native/linux/arm64` |
-| [sake_0.16.0_openbsd_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_openbsd_386.tar.gz) | 3.8 MiB | `native/unknown` |
-| [sake_0.16.0_openbsd_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_openbsd_amd64.tar.gz) | 4.0 MiB | `native/linux/x64` |
-| [sake_0.16.0_windows_386.zip](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_windows_386.zip) | 4.0 MiB | `native/win/x64` |
-| [sake_0.16.0_windows_amd64.zip](https://github.com/alajmo/sake/releases/download/v0.16.0/sake_0.16.0_windows_amd64.zip) | 4.2 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/alajmo/sake/releases/download/v0.18.0/checksums.txt) | 1.5 KiB | `other` |
+| [sake_0.18.0_darwin_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_darwin_amd64.tar.gz) | 4.3 MiB | `native/darwin/x64` |
+| [sake_0.18.0_darwin_arm64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_darwin_arm64.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
+| [sake_0.18.0_freebsd_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_freebsd_386.tar.gz) | 4.0 MiB | `native/unknown` |
+| [sake_0.18.0_freebsd_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_freebsd_amd64.tar.gz) | 4.2 MiB | `native/linux/x64` |
+| [sake_0.18.0_linux_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_linux_386.tar.gz) | 4.1 MiB | `native/unknown` |
+| [sake_0.18.0_linux_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_linux_amd64.tar.gz) | 4.2 MiB | `native/linux/x64` |
+| [sake_0.18.0_linux_arm.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_linux_arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
+| [sake_0.18.0_linux_arm64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_linux_arm64.tar.gz) | 3.8 MiB | `native/linux/arm64` |
+| [sake_0.18.0_netbsd_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_netbsd_386.tar.gz) | 4.0 MiB | `native/unknown` |
+| [sake_0.18.0_netbsd_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_netbsd_amd64.tar.gz) | 4.2 MiB | `native/linux/x64` |
+| [sake_0.18.0_netbsd_arm.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_netbsd_arm.tar.gz) | 4.0 MiB | `native/linux/arm` |
+| [sake_0.18.0_netbsd_arm64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_netbsd_arm64.tar.gz) | 3.8 MiB | `native/linux/arm64` |
+| [sake_0.18.0_openbsd_386.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_openbsd_386.tar.gz) | 4.0 MiB | `native/unknown` |
+| [sake_0.18.0_openbsd_amd64.tar.gz](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_openbsd_amd64.tar.gz) | 4.2 MiB | `native/linux/x64` |
+| [sake_0.18.0_windows_386.zip](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_windows_386.zip) | 4.3 MiB | `native/win/x64` |
+| [sake_0.18.0_windows_amd64.zip](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_windows_amd64.zip) | 4.4 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for sake lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:18:46Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:38:46Z._
