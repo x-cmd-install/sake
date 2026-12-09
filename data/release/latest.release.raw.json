@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1550,
       "digest": "sha256:f2ed53b7f590c1eb0be94fa03a0a8d0ec9ca74c1bddb60b82deb604db3263f68",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-06T17:36:58Z",
       "updated_at": "2026-12-06T17:36:59Z",
       "browser_download_url": "https://github.com/alajmo/sake/releases/download/v0.18.0/checksums.txt"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4451461,
       "digest": "sha256:bc2fac46090f9106ad4740c425f6e623266bd9da076aacf008836886f19bf046",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-06T17:36:57Z",
       "updated_at": "2026-12-06T17:36:57Z",
       "browser_download_url": "https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_linux_amd64.tar.gz"
