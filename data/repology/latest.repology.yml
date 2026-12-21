@@ -26,8 +26,8 @@
   srcname: sysutils/sake
   binname: sake
   visiblename: sysutils/sake
-  version: 0.15.1
-  origversion: 0.15.1_33
+  version: 0.18.0
+  origversion: null
   status: newest
   summary: Task runner for local and remote hosts
   maintainers:
@@ -40,7 +40,7 @@
   visiblename: sake
   version: 0.15.1
   origversion: null
-  status: newest
+  status: outdated
   summary: sake is a task runner for local and remote hosts
   maintainers:
     - herbygillot@github
