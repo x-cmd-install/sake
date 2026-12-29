@@ -48,12 +48,12 @@ Total: **29,173** lines of code across **178** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 10 | 1 | 0 | 1 | 11 |
-| last60d | 2026-10-29 | 3 | 10 | 1 | 0 | 1 | 13 |
-| 90d | 2026-09-29 | 3 | 10 | 1 | 0 | 1 | 13 |
-| last180d | 2026-07-01 | 3 | 10 | 1 | 0 | 1 | 13 |
-| 360d | 2026-01-02 | 3 | 12 | 1 | 0 | 1 | 14 |
-| last720d | 2025-01-07 | 3 | 12 | 1 | 3 | 1 | 18 |
+| 30d | 2026-11-29 | 3 | 10 | 1 | 0 | 1 | 11 |
+| last60d | 2026-10-30 | 3 | 10 | 1 | 0 | 1 | 13 |
+| 90d | 2026-09-30 | 3 | 10 | 1 | 0 | 1 | 13 |
+| last180d | 2026-07-02 | 3 | 10 | 1 | 0 | 1 | 13 |
+| 360d | 2026-01-03 | 3 | 12 | 1 | 0 | 1 | 14 |
+| last720d | 2025-01-08 | 3 | 12 | 1 | 3 | 1 | 18 |
 
 ## Release assets
 
@@ -77,6 +77,10 @@ Total: **29,173** lines of code across **178** files in the top 5 languages.
 | [sake_0.18.0_windows_386.zip](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_windows_386.zip) | 4.3 MiB | `native/win/x64` |
 | [sake_0.18.0_windows_amd64.zip](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_windows_amd64.zip) | 4.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/sake). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for sake lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sake` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +90,4 @@ Install metadata for sake lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:02:39Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:29:06Z._
