@@ -38,7 +38,7 @@ x install sake
 
 ## 流行度
 
-- **Star**: 755 · **Fork**: 23 · **开放 issue**: 37 · **贡献者**: 4
+- **Star**: 756 · **Fork**: 23 · **开放 issue**: 37 · **贡献者**: 4
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install sake
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 10 | 1 | 0 | 1 | 11 |
-| last60d | 2026-10-30 | 3 | 10 | 1 | 0 | 1 | 13 |
-| 90d | 2026-09-30 | 3 | 10 | 1 | 0 | 1 | 13 |
-| last180d | 2026-07-02 | 3 | 10 | 1 | 0 | 1 | 13 |
-| 360d | 2026-01-03 | 3 | 12 | 1 | 0 | 1 | 14 |
-| last720d | 2025-01-08 | 3 | 12 | 1 | 3 | 1 | 18 |
+| 30d | 2026-11-30 | 3 | 9 | 1 | 0 | 1 | 11 |
+| last60d | 2026-10-31 | 3 | 10 | 1 | 0 | 1 | 13 |
+| 90d | 2026-10-01 | 3 | 10 | 1 | 0 | 1 | 13 |
+| last180d | 2026-07-03 | 3 | 10 | 1 | 0 | 1 | 13 |
+| 360d | 2026-01-04 | 3 | 12 | 1 | 0 | 1 | 14 |
+| last720d | 2025-01-09 | 3 | 12 | 1 | 3 | 1 | 18 |
 
 ## Release 资产
 
@@ -77,10 +77,6 @@ x install sake
 | [sake_0.18.0_windows_386.zip](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_windows_386.zip) | 4.3 MiB | `native/win/x64` |
 | [sake_0.18.0_windows_amd64.zip](https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_windows_amd64.zip) | 4.4 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/sake) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 sake 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `sake` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +86,4 @@ sake 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:29:06Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:54:44Z._
